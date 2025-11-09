@@ -19,5 +19,4 @@ print(data.head())
 # Save processed data
 data.to_csv("data/processed/Entities_extracted.csv", index=False)
 print("Entities saved to data/processed/entities_extracted.csv")
- 
- 
+
